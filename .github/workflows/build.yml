@@ -9,6 +9,6 @@ jobs:
         with: { distribution: temurin, java-version: 25 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: 9.7.1 }
-      - run: gradle build
+      - run: gradle build -p clown-giveaway-v2
       - uses: actions/upload-artifact@v4
-        with: { name: mod, path: build/libs/*.jar }
+        with: { name: mod, path: clown-giveaway-v2/build/libs/*.jar }
